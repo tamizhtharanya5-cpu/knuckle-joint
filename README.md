@@ -5,6 +5,10 @@
 
 To assemble and dismantle the given knuckle joint components and study their construction and working principle.
 
+NAME : KAVISKA B 
+
+REG NO.: 212224250008
+
 **2. Apparatus Required**
 
 1. Knuckle joint components.
