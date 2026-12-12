@@ -5,9 +5,9 @@
 
 To assemble and dismantle the given knuckle joint components and study their construction and working principle.
 
-NAME : KAVISKA B 
+NAME : TAMIZH THARANYA V
 
-REG NO.: 212224250008
+REG NO.: 212224250018
 
 **2. Apparatus Required**
 
